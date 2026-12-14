@@ -251,7 +251,7 @@ index=botsv3 sourcetype=aws:cloudtrail eventName=UpdateAccessKey "AKIA...PXUPA" 
 ![non-cloudtrail events](screenshots/15b-non-cloudtrail.png)
 ![smtp event](screenshots/16-smtp-event.png)
 ![osquery events](screenshots/16b-osquery-events.png)
-![bstoll event](screenshots/17-bstoll-updateaccesskey.png)
+![bstoll event](screenshots/17-bstoll-updateaccesskey.png..png)
 
 ---
 
