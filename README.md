@@ -93,7 +93,7 @@ index=botsv3 sourcetype=aws:cloudtrail errorCode=* | stats count by userIdentity
 **Meaning:** Nearly all the meaningful failures come from `web_admin`. Only 185 of the failed launches were permission denials. The rest failed because of limits or capacity. The attempts to create users and keys were real permission denials.
 
 ![errors](screenshots/04-errors.png)
-![errors page 2](screenshots/04b-errors-page2.png)
+![errors page 2](screenshots/04-errors1.png)
 
 ### Step 4: Where is the activity coming from?
 
