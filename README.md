@@ -77,7 +77,7 @@ index=botsv3 sourcetype=aws:cloudtrail | stats count by eventName | sort - count
 
 **Meaning:** `DescribeConfigRuleEvaluationStatus` is a read-only compliance check, so I treat it as routine. `RunInstances` launches new servers, which costs money and is something attackers try, so I checked who called it and whether it worked.
 
-![events](screenshots/03-events.png)
+![events](screenshots/03-events1.png)
 
 ### Step 3: What is failing?
 
