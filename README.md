@@ -198,7 +198,7 @@ index=botsv3 sourcetype=aws:cloudtrail userIdentity.userName=web_admin NOT userI
 
 **Meaning:** These are direct calls with the long-term key, not with temporary credentials. Six calls in one second suggests a script or tool, though that is my inference.
 
-![no mfa events](screenshots/10-no-mfa-events.png)
+![no mfa events](screenshots/10-without-MFA.png)
 
 ### Step 11: How are the two access keys connected?
 
