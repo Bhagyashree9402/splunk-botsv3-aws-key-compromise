@@ -248,7 +248,7 @@ index=botsv3 sourcetype=aws:cloudtrail eventName=UpdateAccessKey "AKIA...PXUPA" 
 **Meaning:** About 40 seconds after the first misuse, AWS told the company the key was exposed on GitHub. The company ran an incident-response tool against the key starting at 02:30:53, and the key was set to Inactive at 02:36:12, about 20 minutes after first use and after the last `web_admin` event (02:28:54). The `UpdateAccessKey` call appears to have been made through the AWS console and not by the command-line tool, so I treat the two as separate response actions. I cannot tell from this data why the tool was run three times.
 
 ![other sourcetypes](screenshots/15-key-other-sourcetypes.png)
-![non-cloudtrail events](screenshots/15b-non-cloudtrail-events.png)
+![non-cloudtrail events](screenshots/15b-non-cloudtrail.png)
 ![smtp event](screenshots/16-smtp-event.png)
 ![osquery events](screenshots/16b-osquery-events.png)
 ![bstoll event](screenshots/17-bstoll-updateaccesskey.png)
