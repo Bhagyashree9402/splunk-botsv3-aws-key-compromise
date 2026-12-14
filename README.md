@@ -219,7 +219,7 @@ index=botsv3 sourcetype=aws:cloudtrail userIdentity.userName=web_admin | stats c
 
 **Meaning:** The long-term key was used from Ashburn to create temporary credentials, which were then used from Beijing. The long-term key is the root of the problem, because it keeps working until someone revokes it.
 
-![access keys](screenshots/12-access-keys.png)
+![access keys](screenshots/12-accesskey.png)
 ![session token](screenshots/13-session-token-credentials.png)
 ![ip by key](screenshots/14-ip-by-key.png)
 
