@@ -183,7 +183,7 @@ index=botsv3 sourcetype=aws:cloudtrail userIdentity.userName=web_admin | stats c
 
 **Meaning:** Four locations in about 12 minutes is an "impossible travel" pattern, so these are separate machines using the same credentials. IP geolocation is approximate, and Ashburn is a major AWS data-center location, so that IP may be a cloud server. I did not check IP ownership with a whois lookup.
 
-![geolocation](screenshots/11-ip-geolocation.png)
+![geolocation](screenshots/11-iplocation.png)
 
 ### Step 10: The 9 events without MFA data
 
